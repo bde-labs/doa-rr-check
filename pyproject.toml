@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "doa-rr-check"
+version = "0.1.0"
+description = "Check one saved DOA presentation line: enterprise, type, location, media type, and base64."
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+keywords = ["dns", "doa", "base64", "presentation", "media-type", "checker"]
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/doa-rr-check"
+Issues = "https://github.com/bde-labs/doa-rr-check/issues"
+
+[project.scripts]
+doa-rr-check = "doa_rr_check.cli:main"
+
+[tool.setuptools]
+packages = ["doa_rr_check"]
